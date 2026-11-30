@@ -60,9 +60,10 @@ public class MdExecute {
             || version.contains("11.4.")
             || version.contains("11.8.")
             || version.contains("12.3.")
-            || version.contains("13.0."))) {
+            || version.contains("13.0.")
+            || version.contains("13.1."))) {
           throw new MdExceptionInvalidVersion(
-              "MariaDB 10.11, 11.4, 11.8, 12.3, 13.0 is required.");
+              "MariaDB 10.11, 11.4, 11.8, 12.3, 13.0, 13.1 is required.");
         }
       }
 
